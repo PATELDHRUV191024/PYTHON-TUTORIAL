@@ -1,0 +1,10 @@
+# Find the Length of Set
+
+s = set()
+
+s.add(20)
+s.add(20.0)
+s.add("20")
+
+print(s)
+print("Length of set:", len(s))
